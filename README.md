@@ -13,9 +13,7 @@ VeilCollector is MineCraft plugin that lets each player filter dropped-item pick
 - Event-driven pickup filtering; no repeating scans of nearby item entities.
 - Tab completion for commands and item names.
 
-Designed for Paper 26.2 and Java 25.
-
-[Source code](https://github.com/Mostafa651/VeilCollector) · [Report a bug or request a feature](https://github.com/Mostafa651/VeilCollector/issues)
+[Report a bug or request a feature](https://github.com/Mostafa651/VeilCollector/issues)
 
 ## Commands
 
