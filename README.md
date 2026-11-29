@@ -1,7 +1,5 @@
 # VeilCollector
 
-[![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0-only-blue.svg)](LICENSE)
-
 VeilCollector is MineCraft plugin that lets each player filter dropped-item pickups. Keep the drops you want and leave the rest on the ground.
 
 ## Features
