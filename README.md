@@ -1,6 +1,6 @@
 # VeilCollector
 
-VeilCollector is MineCraft plugin that lets each player filter dropped-item pickups. Keep the drops you want and leave the rest on the ground.
+VeilCollector is a Paper plugin that lets each player filter dropped-item pickups. Keep the drops you want and leave the rest on the ground.
 
 ## Features
 
@@ -27,6 +27,31 @@ VeilCollector is MineCraft plugin that lets each player filter dropped-item pick
 - `/vc mode blacklist` picks up everything except listed items.
 - `/veilcollector` and `/veilcollect` are aliases for `/vc`.
 
-The `veilcollector.use` permission defaults to everyone. Filtering is disabled for players until they enable it
+The `veilcollector.use` permission defaults to everyone. Filtering is disabled for players until they enable it.
 
 Item names are case-insensitive and accept spaces, hyphens, and an optional `minecraft:` prefix. For example, `/vc add ancient_debris`, `/vc add ore`, and `/vc add ores` are supported. The ore preset includes common ore blocks and drops such as raw metals, ingots, redstone, lapis, diamonds, emeralds, quartz, and ancient debris. The stones preset includes stone, cobblestone, deepslate, cobbled deepslate, andesite, granite, and diorite.
+
+## Project structure
+
+```text
+src/main/java/com/pathrealms/veilcollector/
+  VeilCollectorPlugin.java           Plugin lifecycle and wiring
+  command/VeilCollectorCommand.java  /vc commands and tab completion
+  filter/MaterialFilters.java        Item parsing and ore/stone presets
+  listener/PickupFilterListener.java Pickup event filtering
+  model/                               FilterMode and PlayerSettings
+  storage/                             PlayerSettingsRepository
+src/main/resources/
+  plugin.yml                           Plugin entry point and command metadata
+  config.yml                           Configurable message prefix
+```
+
+## Build
+
+Requires Java 25 and Maven. Build the plugin with:
+
+```sh
+mvn package
+```
+
+The plugin jar is created at `target/VeilCollector-1.0.0.jar`. Install it in the server's `plugins` directory and restart Paper.
