@@ -1,0 +1,14 @@
+name: VeilCollector
+version: 1.0.0
+main: com.pathrealms.veilcollector.VeilCollectorPlugin
+api-version: '26.2'
+description: Per-player whitelist and blacklist filters for dropped-item pickups.
+commands:
+  vc:
+    description: Manage your VeilCollector item filter.
+    usage: /vc <add|remove|list|clear|enable|disable|mode>
+    aliases: [veilcollector, veilcollect]
+permissions:
+  veilcollector.use:
+    description: Allows use of VeilCollector commands and item filtering.
+    default: true
