@@ -1,7 +1,8 @@
 name: VeilCollector
 version: 1.0.0
 main: com.pathrealms.veilcollector.VeilCollectorPlugin
-api-version: '26.2'
+api-version: '1.21.11'
+folia-supported: true
 description: Per-player whitelist and blacklist filters for dropped-item pickups.
 commands:
   vc:
