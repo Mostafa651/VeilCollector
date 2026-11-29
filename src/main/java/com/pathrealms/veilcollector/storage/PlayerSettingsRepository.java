@@ -65,7 +65,7 @@ public final class PlayerSettingsRepository {
         return playerSettings;
     }
 
-    public boolean save(UUID playerId, String playerName, PlayerSettings settings) {
+    public synchronized boolean save(UUID playerId, String playerName, PlayerSettings settings) {
         String path = playerId.toString();
         YamlConfiguration updatedData = YamlConfiguration.loadConfiguration(dataFile);
         updatedData.set(path + ".name", playerName);
