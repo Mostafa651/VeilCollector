@@ -13,6 +13,9 @@ VeilCollector is MineCraft plugin that lets each player filter dropped-item pick
 
 [Report a bug or request a feature](https://github.com/Mostafa651/VeilCollector/issues)
 
+## Preview
+<img width="426" height="240" alt="VeilCollector" src="https://github.com/user-attachments/assets/c54fec3f-de98-4ad3-aae3-5fdd9dd7ffc5" />
+
 ## Commands
 
 - `/vc add <item|ore|ores|stones>` adds an item or preset to your filter.
