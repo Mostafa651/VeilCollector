@@ -27,9 +27,3 @@ VeilCollector is MineCraft plugin that lets each player filter dropped-item pick
 The `veilcollector.use` permission defaults to everyone. Filtering is disabled for players until they enable it
 
 Item names are case-insensitive and accept spaces, hyphens, and an optional `minecraft:` prefix. For example, `/vc add ancient_debris`, `/vc add ore`, and `/vc add ores` are supported. The ore preset includes common ore blocks and drops such as raw metals, ingots, redstone, lapis, diamonds, emeralds, quartz, and ancient debris. The stones preset includes stone, cobblestone, deepslate, cobbled deepslate, andesite, granite, and diorite.
-
-
-
-## License
-
-VeilCollector is licensed under the GNU Affero General Public License, version 3 only. See [LICENSE](LICENSE). The license identifier is `AGPL-3.0-only`.
