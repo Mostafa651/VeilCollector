@@ -1,4 +1,6 @@
-/target/
+.gradle/
+build/
+target/
 /.idea/
 /.vscode/
 *.iml

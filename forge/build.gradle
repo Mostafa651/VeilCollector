@@ -1,0 +1,29 @@
+base {
+    archivesName = "${project.property('modName')}-forge"
+}
+
+// Add ForgeGradle here when pinning a specific Forge + Minecraft build.
+dependencies {
+    implementation project(':common')
+}
+
+processResources {
+    def props = [
+        mod_id             : project.property('modId'),
+        mod_name           : project.property('modName'),
+        mod_version        : project.version,
+        mod_license        : project.property('modLicense'),
+        mod_description    : project.property('modDescription'),
+        mod_authors        : project.property('modAuthors'),
+        mod_url            : project.property('modUrl'),
+        minecraft_min_version: project.property('minecraftMinVersion')
+    ]
+    inputs.properties props
+    filesMatching('META-INF/mods.toml') {
+        expand props
+    }
+}
+
+jar {
+    from(project(':common').sourceSets.main.output)
+}

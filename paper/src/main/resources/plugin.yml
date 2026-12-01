@@ -1,0 +1,15 @@
+name: VeilCollector
+version: '${version}'
+main: com.pathrealms.veilcollector.paper.VeilCollectorPlugin
+api-version: '${apiVersion}'
+folia-supported: true
+description: ${description}
+commands:
+  vc:
+    description: Manage your VeilCollector item filter.
+    usage: /vc <add|remove|list|clear|enable|disable|mode>
+    aliases: [veilcollector, veilcollect]
+permissions:
+  veilcollector.use:
+    description: Allows use of VeilCollector commands and item filtering.
+    default: true

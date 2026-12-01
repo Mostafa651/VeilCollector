@@ -1,0 +1,25 @@
+base {
+    archivesName = "${project.property('modName')}"
+}
+
+dependencies {
+    implementation project(':common')
+    compileOnly "io.papermc.paper:paper-api:${project.property('paperApiVersion')}"
+    testImplementation "io.papermc.paper:paper-api:${project.property('paperApiVersion')}"
+}
+
+processResources {
+    def props = [
+        version: project.version,
+        description: project.property('modDescription'),
+        apiVersion: project.property('minecraftMinVersion')
+    ]
+    inputs.properties props
+    filesMatching('plugin.yml') {
+        expand props
+    }
+}
+
+jar {
+    from(project(':common').sourceSets.main.output)
+}
