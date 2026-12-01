@@ -31,10 +31,3 @@ VeilCollector is MineCraft plugin that lets each player filter dropped-item pick
 The `veilcollector.use` permission defaults to everyone. Filtering is disabled for players until they enable it
 
 Item names are case-insensitive and accept spaces, hyphens, and an optional `minecraft:` prefix. For example, `/vc add ancient_debris`, `/vc add ore`, and `/vc add ores` are supported. The ore preset includes common ore blocks and drops such as raw metals, ingots, redstone, lapis, diamonds, emeralds, quartz, and ancient debris. The stones preset includes stone, cobblestone, deepslate, cobbled deepslate, andesite, granite, and diorite.
-
-## Compatibility
-
-- Minecraft versions: 1.21.11 through 26.3 inclusive. Versions newer than 26.3 may load, but are not tested and are not guaranteed to work. Versions older than 1.21.11 are unsupported.
-- Server software: Paper is the primary target. Purpur and Folia are recognized as Paper-family servers; Folia is declared as supported, but has not been validated on a live Folia server. Spigot and other implementations are unverified.
-- Java: Java 21 or newer is required for the plugin build. Paper 26.1 and newer require Java 25 to run the server.
-- Fabric, Forge, NeoForge, and vanilla Minecraft are not supported; they need a separate mod implementation or a plugin-capable server.
